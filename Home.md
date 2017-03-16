@@ -1,6 +1,6 @@
-Welcome to the Battleships-SWE20001 wiki!
+#h1 Battleships-SWE20001
 
-Team Members:  
+#h2 Team Members:  
 
 Lachlan Haggart 5847737  
 
