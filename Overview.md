@@ -1,4 +1,3 @@
-## Overview of the gameplay
 Battleship is a guessing game for two players. The game scenario is a sea battle between two marine armies, particularly the player (user) versus the computer. Each side picks five different ships with different health levels and place (horizontally or vertically) them into their own battlefield made up of 10x10 grid of square. The player and computer side will attack each other in turns by locating and firing at the opponent’s ships position, the team that has their five ships completely eliminated will lose the game.
 
 **Target platform**: Mac OS and Windows.
