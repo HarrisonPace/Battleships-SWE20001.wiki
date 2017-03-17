@@ -4,6 +4,8 @@
 - Ships
 - Board (Player and computer)
 - Radar
+- Hit marker
+- Miss marker
 - End game screen (I.e Play again? Score:..)
 
 ### Sounds:
