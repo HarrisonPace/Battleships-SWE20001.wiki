@@ -17,7 +17,7 @@ The general interface background will be dark grey, with Battleships appearing o
 
 ![grey](https://s-media-cache-ak0.pinimg.com/564x/36/54/b3/3654b3bc69cda0fa7b9909a5b08ec89a.jpg)
 
-![lightgrey](http://img1.findthebest.com/sites/default/files/2307/media/images/t2/Light_Gray_429810_i0.png)
+![lightgrey](http://www.harloff.com/healthcareCarts/ColorOptions/GRAY.jpg)
 
 ***
   
