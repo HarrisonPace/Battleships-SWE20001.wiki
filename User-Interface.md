@@ -21,10 +21,10 @@ The player boards will be blue.
 
 ***
 
-The general interface background will be dark grey, with Battleships appearing on the Player board in light grey.
+The general interface background will be black, with Battleships appearing on the Player board in grey.
 
 ***
 
+![black](https://colormetrix.com/wp-content/uploads/2014/05/Black.jpg)
 ![grey](https://s-media-cache-ak0.pinimg.com/564x/36/54/b3/3654b3bc69cda0fa7b9909a5b08ec89a.jpg)
 
-![lightgrey](http://www.harloff.com/healthcareCarts/ColorOptions/GRAY.jpg)
