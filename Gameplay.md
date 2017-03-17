@@ -1,4 +1,3 @@
-## Battle ships Gameplay
 The player versing the computer.
 The player will have two screens, your “board” and your “radar”.
 1. The player starts the game with placing their ships on the board, aligning them to the grid. Each ship has a different size “its slots or hp”, these ships can be rotated at 90 degree angles and be placed anywhere on the board as long as they don’t over lap and are entirely on the board. The ai would then place theirs in the same manor. 
