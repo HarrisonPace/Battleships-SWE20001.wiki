@@ -1,13 +1,10 @@
-#h1 Battleships-SWE20001
+# Battleship SWE20001
 
-#h2 Team Members:  
+## Team Members:
 
-Lachlan Haggart 5847737  
+* Lachlan Haggart 5847737
+* Hoang Nguyen 100025993
+* Tyler Barker 100495787 
+* Harrison Pace 101118700
+* Ryan Reichenberg 101106611   
 
-Hoang Nguyen 100025993  
-
-Tyler Barker 100495787  
-
-Harrison Pace 101118700  
-
-Ryan Reichenberg 101106611
