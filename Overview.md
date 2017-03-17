@@ -4,4 +4,4 @@ Battleship is a guessing game for two players. The game scenario is a sea battle
 
 **Visual style**: The game visualization consists of two blue-colored battlefields over a grey background, constructed with 10x10 grid of square on each side, on which five ships are placed on. The wrongly attacked square is generally marked with color white, while the attacked part of the ship is colored in red.
 
-**Audio style**: The audio of the game focuses mostly on the shooting and exploding sounds effect in gameplay.
+**Audio style**: The audio of the game focuses mostly on the shooting and exploding sounds effect in gameplay (miss or target hit effects will differentiate). Additionally, there would be distinct winning and losing sound for the player at the end of the game round.
