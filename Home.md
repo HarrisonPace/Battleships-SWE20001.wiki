@@ -1,4 +1,4 @@
-# Battleship SWE20001
+# Battleship SWE20001 - Team 4
 
 ## Team Members:
 
