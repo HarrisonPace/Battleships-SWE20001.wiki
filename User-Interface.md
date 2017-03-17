@@ -11,14 +11,6 @@ User interaction will be done entirely via mouse clicks on the opponents grid. I
 
 Text used to display player names and output messages will be white.  
 
-The general interface background will be dark grey, with Battleships appearing on the Player board in light grey.
-
-***
-
-![grey](https://s-media-cache-ak0.pinimg.com/564x/36/54/b3/3654b3bc69cda0fa7b9909a5b08ec89a.jpg)
-
-![lightgrey](http://www.harloff.com/healthcareCarts/ColorOptions/GRAY.jpg)
-
 ***
   
 The player boards will be blue.
@@ -26,3 +18,13 @@ The player boards will be blue.
 ***
 
 ![blue](http://allegrofabrics.com/images/detailed/3/bahamablue.jpg)
+
+***
+
+The general interface background will be dark grey, with Battleships appearing on the Player board in light grey.
+
+***
+
+![grey](https://s-media-cache-ak0.pinimg.com/564x/36/54/b3/3654b3bc69cda0fa7b9909a5b08ec89a.jpg)
+
+![lightgrey](http://www.harloff.com/healthcareCarts/ColorOptions/GRAY.jpg)
