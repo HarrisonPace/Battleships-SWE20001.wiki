@@ -1,12 +1,12 @@
-#Main Menu
+# Main Menu
 ![](http://i.imgur.com/goC0ctm.jpg)
-#Options
+# Options
 ![](http://i.imgur.com/PMnI6RC.jpg)
-#Splash Screen
+# Splash Screen
 ![](http://i.imgur.com/fscs0YM.png)
-#Gameplay
+# Gameplay
 ![](http://i.imgur.com/ACJcV2B.png)
-#Credits
+# Credits
 ![](http://i.imgur.com/lF6YyQW.png)
-#High Score
+# High Score
 ![](http://i.imgur.com/bLnrJ3A.jpg)
