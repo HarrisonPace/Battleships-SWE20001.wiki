@@ -5,4 +5,14 @@ Just above the two grids will be a header displaying the players names (i.e Play
   
 ## Interaction
 
-User interaction will be done entirely via mouse clicks on the opponents grid. If a player's grid coordinate doesn't hit a ship, that tile will be marked white for a miss and the message box will output accordingly. For selections resulting in a hit, the message box will output accordingly, and the tile will turn red.
+User interaction will be done entirely via mouse clicks on the opponents grid. If a player's grid coordinate doesn't hit a ship, that tile will be marked white for a miss and the message box will output accordingly. For selections resulting in a hit, the message box will output accordingly, and the tile will turn red.  
+
+## Colour Scheme
+
+Text used to display player names and output messages will be white.  
+
+The general interface background will be grey.
+![grey](https://s-media-cache-ak0.pinimg.com/564x/36/54/b3/3654b3bc69cda0fa7b9909a5b08ec89a.jpg)  
+  
+The player boards will be blue.
+![blue](http://allegrofabrics.com/images/detailed/3/bahamablue.jpg)
