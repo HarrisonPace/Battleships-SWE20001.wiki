@@ -1,4 +1,4 @@
-The player versing the computer.
+The player versing the computer.<br/>
 The player will have two screens, your “board” and your “radar”.
 1. The player starts the game with placing their ships on the board, aligning them to the grid. Each ship has a different size “its slots or hp”, these ships can be rotated at 90 degree angles and be placed anywhere on the board as long as they don’t over lap and are entirely on the board. The ai would then place theirs in the same manner but not shown to the player. 
 2. The player will be shown two screens one of which will have their ships and the other will be blank, “the radar”. The radar is used to mark what locations have been played by the player, red and white marks will show if the location was a hit or miss respectively.
