@@ -1,4 +1,5 @@
 List of files:
+
 	Src/
 		DeploymentController - The DeploymentController controls the players actions during the deployment phase.
 		DiscoveryController - The battle phase is handled by the DiscoveryController (i.e attacking a location clicked)
