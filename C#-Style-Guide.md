@@ -17,4 +17,14 @@ I think this style is much neater:
         Console.WriteLine("This is the preferred.");
     } 
   
-This method maintains that the opening curly bracket be placed on the same line as the relevant statement, and is followed by an empty line to maintain readability. This is style this project will follow.
+This method maintains that the opening curly bracket be placed on the same line as the relevant statement, and is followed by an empty line to maintain readability. This is style this project will follow.  
+
+## Layout Conventions
+
+As per the Microsoft style guide, code layout convention will adhere to a few simple rules:  
+* Four character indentation
+* Tabs saved as spaces
+* Write only one statement per line
+* Write only one declaration per line
+* Add at least one blank line between method definitions and property definitions
+* Use parentheses to make expressions as clear as possible
