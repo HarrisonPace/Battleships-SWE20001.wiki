@@ -41,3 +41,20 @@ Get and Set properties should be declared (where possible) with get/set code blo
 	    get { return _color; }
 	    set { _color = value; } 
     }
+
+
+## Functions vs Expressions Parentheses
+
+When declaring a function, no whitespace is to come before the parentheses following a function name:  
+
+    public string myFunction(string user) {
+    
+        Console.WriteLine("Don't use a space when calling or declaring functions, " + user);
+    }
+
+When declaring expressions and loops on the other hand, a space before parentheses is preferred: 
+
+    if (spaceBeforeExpression) {
+    
+        Console.WriteLine("You done did real good, friend.");
+    }
