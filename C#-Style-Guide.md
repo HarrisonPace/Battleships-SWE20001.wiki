@@ -8,11 +8,13 @@ For example:
     if (defaultStyle)
     {
         Console.WriteLine("This is the default.");
-    } .
+    } 
  
 I think this style is much neater:
   
     if (preferredStyle) {
     
         Console.WriteLine("This is the preferred.");
-    } . 
+    } 
+  
+This method maintains that the opening curly bracket be placed on the same line as the relevant statement, and is followed by an empty line to maintain readability. This is style this project will follow.
