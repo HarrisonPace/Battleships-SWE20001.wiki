@@ -8,8 +8,10 @@ For example:
     if (defaultStyle)
     {
         Console.WriteLine("This is the default.");
-    } . 
-I think this style is much neater:  
+    } .
+ 
+I think this style is much neater:
+  
     if (preferredStyle) {
     
         Console.WriteLine("This is the preferred.");
