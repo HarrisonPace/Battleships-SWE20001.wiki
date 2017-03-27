@@ -38,6 +38,6 @@ Private variable names must be declared with an underscore preceding the variabl
 Get and Set properties should be declared (where possible) with get/set code blocks each on their own, single line:
 
     public Color Color {
-	get { return _color; }
-	set { _color = value; } 
+	    get { return _color; }
+	    set { _color = value; } 
     }
