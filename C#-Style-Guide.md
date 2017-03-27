@@ -3,7 +3,8 @@ The following C# Style Guide largely follows Microsoft Visual Studio's C# Style 
 ### Code Blocks
 
 Personally, I don't particularly like Microsoft's default setting when it comes to code blocks, which suggests reserving a new line for both open and close curly brackets - {} .  
-For example:  
+For example:
+
     if (defaultStyle)
     {
         Console.WriteLine("This is the default.");
