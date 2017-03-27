@@ -1,6 +1,6 @@
 The following C# Style Guide largely follows Microsoft Visual Studio's C# Style Guide, which can be found here: https://msdn.microsoft.com/en-us/library/ff926074.aspx
 
-### Code Blocks
+## Code Blocks
 
 Personally, I don't particularly like Microsoft's default setting when it comes to code blocks, which suggests reserving a new line for both open and close curly brackets - {} .  
 For example:
@@ -28,3 +28,16 @@ As per the Microsoft style guide, code layout convention will adhere to a few si
 * Write only one declaration per line
 * Add at least one blank line between method definitions and property definitions
 * Use parentheses to make expressions as clear as possible
+
+## Class Definitions
+
+Private variable names must be declared with an underscore preceding the variable name:
+
+    private int _minutes;
+
+Get and Set properties should be declared (where possible) with get/set code blocks each on their own, single line:
+
+    public Color Color {
+	get { return _color; }
+	set { _color = value; } 
+    }
