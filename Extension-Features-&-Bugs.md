@@ -2,7 +2,8 @@
 
 1. Add better Audio Resources
 2. Add Multiplayer Support 
-
+3. Back to Home Screen button from selecting ship menu
+4. Add Placeholder for ship placement
 
 # Bugs & Errors
 
@@ -10,3 +11,4 @@
 2. Fix Mouse Position relative to Ship Placement
 3. Show destroyed ships.
 4. Fix Instability when starting Game.
+5. Fix ship placement relative button (arrow button) and its function.
