@@ -19,15 +19,13 @@ I think this style is much neater:
   
 This method maintains that the opening curly bracket be placed on the same line as the relevant statement, and is followed by an empty line to maintain readability. This is style this project will follow.  
 
-## Layout Conventions
+## Naming Conventions
 
-As per the Microsoft style guide, code layout convention will adhere to a few simple rules:  
-* Four character indentation
-* Tabs saved as spaces
-* Write only one statement per line
-* Write only one declaration per line
-* Add at least one blank line between method definitions and property definitions
-* Use parentheses to make expressions as clear as possible
+Global variables must use all caps with underscores separating multi-word names.  
+    const VALUE_OF_GLOBAL;
+
+General variables must use camelCase.  
+    var myString = "thisIsCamelCase";
 
 ## Class Definitions
 
@@ -58,3 +56,13 @@ When declaring expressions and loops on the other hand, a space before parenthes
     
         Console.WriteLine("You done did real good, friend.");
     }
+
+## Layout Conventions
+
+As per the Microsoft style guide, code layout convention will adhere to a few simple rules:  
+* Four character indentation
+* Tabs saved as spaces
+* Write only one statement per line
+* Write only one declaration per line
+* Add at least one blank line between method definitions and property definitions
+* Use parentheses to make expressions as clear as possible
