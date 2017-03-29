@@ -23,7 +23,7 @@ This method maintains that the opening curly bracket be placed on the same line 
 
 Global variables must use all caps with underscores separating multi-word names. 
  
-    const VALUE_OF_GLOBAL;
+    const VALUE_OF_GLOBAL = 9999;
 
 General variables must use camelCase.  
 
