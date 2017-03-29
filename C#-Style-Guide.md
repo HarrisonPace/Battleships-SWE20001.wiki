@@ -21,10 +21,12 @@ This method maintains that the opening curly bracket be placed on the same line 
 
 ## Naming Conventions
 
-Global variables must use all caps with underscores separating multi-word names.  
+Global variables must use all caps with underscores separating multi-word names. 
+ 
     const VALUE_OF_GLOBAL;
 
 General variables must use camelCase.  
+
     var myString = "thisIsCamelCase";
 
 ## Class Definitions
