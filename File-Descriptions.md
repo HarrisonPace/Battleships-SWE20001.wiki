@@ -45,6 +45,15 @@ Resources/
          panels
             FileDialog.txt
          sounds
+            error.wav
+            hit.wav
+            horrordrone.wav
+            lose.wav
+            sink.wav
+            SwinGameStart.ogg
+            SwinGameStart.wav
+            watershot.wav
+            winner.wav
          highscore.txt
          swingame.icns
          swingame.ico
