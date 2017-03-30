@@ -31,6 +31,7 @@ List of files:
 		TileView - The values that are visable for a given tile.
 
 Resources/
+
          animations
             splash.txt
             startup.txt
