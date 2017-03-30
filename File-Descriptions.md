@@ -45,6 +45,40 @@ Resources/
            ffaces.ttf
            maven_pro_regular.ttf
          images
+            deploy.jpg
+            deploy_button_hi.png
+            deploy_button_horiz.png
+            deploy_button_vert.png
+            deploy_button_play.png
+            deploy_button_randomize.png
+            discover.png
+            explosion.png
+            fdFile.png
+            fdFolder.png
+            FileDialog_Active.png
+            FileDialog_Background.png
+            FileDialog_Inactive.png
+            FileDialog_Scroll.png
+            FileDialog_ScrollSmall.png
+            Loader_empty.png
+            Loader_full.png
+            main_page.jpg
+            ship_deploy_horiz_1.png
+            ship_deploy_horiz_2.png
+            ship_deploy_horiz_3.png
+            ship_deploy_horiz_4.png
+            ship_deploy_horiz_5.png
+            ship_deploy_vert_1.png
+            ship_deploy_vert_2.png
+            ship_deploy_vert_3.png
+            ship_deploy_vert_4.png
+            ship_deploy_vert_5.png
+            swinburne.jpg
+            SplashBack.png
+            swingameani.png
+            SwinGameAni.jpg
+            splash.png
+            
          panels
             FileDialog.txt
          sounds
