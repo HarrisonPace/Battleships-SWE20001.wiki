@@ -40,7 +40,10 @@ Resources/
             FileDialog.txt
             splash.txt
          fonts
-           
+           arial.ttf
+           cour.ttf
+           ffaces.ttf
+           maven_pro_regular.ttf
          images
          panels
             FileDialog.txt
