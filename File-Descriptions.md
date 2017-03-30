@@ -1,6 +1,7 @@
 List of files:
 
 	Src/
+
 		DeploymentController - The DeploymentController controls the players actions during the deployment phase.
 		DiscoveryController - The battle phase is handled by the DiscoveryController (i.e attacking a location clicked)
 		EndingGameController - The EndingGameController is responsible for managing the interactions at the end of a game.
@@ -13,6 +14,7 @@ List of files:
 		UtilityFunctions - This includes a number of utility methods for drawing and interacting with the Mouse (eg. MouseInRectangle)
 
 	Model/
+
 		AIHardPlayer -  AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destoy all around tiles that have been hit.
 		AIMediumPlayer -The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship
 		AIOption -The different AI levels.
