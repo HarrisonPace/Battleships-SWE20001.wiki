@@ -29,3 +29,20 @@ List of files:
 		ShipName - The names of all of the ships in the game
 		Tile - Tile knows its location on the grid, if it is a ship and if it has been shot before
 		TileView - The values that are visable for a given tile.
+
+Resources/
+         animations
+            splash.txt
+            startup.txt
+         bundles
+            FileDialog.txt
+            splash.txt
+         fonts
+           
+         images
+         panels
+            FileDialog.txt
+         sounds
+         highscore.txt
+         swingame.icns
+         swingame.ico
