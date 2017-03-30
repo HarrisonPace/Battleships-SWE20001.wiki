@@ -39,7 +39,7 @@ Resources/
          bundles
             FileDialog.txt
             splash.txt
-         fonts
+         fonts - Fonts used for 
            arial.ttf
            cour.ttf
            ffaces.ttf
