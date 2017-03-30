@@ -34,17 +34,18 @@ List of files:
 Resources/
 
          animations
-            splash.txt
-            startup.txt
+            splash.txt - This animation file contains the splash and explosion animation 
+            startup.txt - This animation file contains the SwinGame splash screen animation. 
+
          bundles
             FileDialog.txt
-            splash.txt
-         fonts - Fonts used for 
+            splash.txt - This loads all of the resourced used by the splash screen
+         fonts - Fonts used for different assets
            arial.ttf
            cour.ttf
            ffaces.ttf
            maven_pro_regular.ttf
-         images
+         images - Images used for various assets I.e ships or main menu.
             deploy.jpg
             deploy_button_hi.png
             deploy_button_horiz.png
@@ -80,8 +81,8 @@ Resources/
             splash.png
             
          panels
-            FileDialog.txt
-         sounds
+            FileDialog.txt - Load bitmaps for the panel/loads Fonts for labels before creating panels.
+         sounds - Sounds used for interactions
             error.wav
             hit.wav
             horrordrone.wav
@@ -91,6 +92,6 @@ Resources/
             SwinGameStart.wav
             watershot.wav
             winner.wav
-         highscore.txt
+         highscore.txt - Text file used to store highscore data.
          swingame.icns
-         swingame.ico
+         swingame.ico - Game window Icon.
