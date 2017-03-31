@@ -13,3 +13,4 @@
 4. Fix Instability when starting Game.
 5. Fix ship placement relative button (arrow button) and its function.
 6. Play button can't be clicked when three/four/five-square ship is currently selected.
+7. Graphics incompatibility with some versions of macOS Sierra (Worth noting, at least)
