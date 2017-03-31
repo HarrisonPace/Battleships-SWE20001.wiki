@@ -12,4 +12,4 @@
 3. Show destroyed ships.
 4. Fix Instability when starting Game.
 5. Fix ship placement relative button (arrow button) and its function.
-6. Play button can't be clicked when five-square ship is currently selected.
+6. Play button can't be clicked when three/four/five-square ship is currently selected.
