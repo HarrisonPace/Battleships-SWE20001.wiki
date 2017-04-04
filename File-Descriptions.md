@@ -96,5 +96,8 @@ Resources/
          swingame.icns
          swingame.ico - Game window Icon.
 
+Files not being used:
 
-TODO: Check all resources are loaded.
+        Maven_pro_regular.ttf
+        FileDialog_*.png - I.e FileDialog_Active.png,etc
+        siren.wav - missing
