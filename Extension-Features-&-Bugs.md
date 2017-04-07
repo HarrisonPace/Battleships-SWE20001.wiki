@@ -18,3 +18,4 @@
 7. Graphics incompatibility with some versions of macOS Sierra (Worth noting, at least)
 8. Game ending cause game to lag(Game window becomes unresponsive)
 9. Win message doesn't show
+10. when typing name on leader board it only shows 2 characters
