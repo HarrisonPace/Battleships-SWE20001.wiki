@@ -9,13 +9,12 @@
 
 # Bugs & Errors
 
-1. Placement of Ships
-2. Fix Mouse Position relative to Ship Placement
-3. Show destroyed ships.
-4. Fix Instability when starting Game.
-5. Fix ship placement relative button (arrow button) and its function.
-6. Play button can't be clicked when three/four/five-square ship is currently selected.
-7. Graphics incompatibility with some versions of macOS Sierra (Worth noting, at least)
-8. Game ending cause game to lag(Game window becomes unresponsive)
+1. Fix Mouse Position relative to Ship Placement [FIXED]
+2. Show destroyed ships.
+3. Fix Instability when starting Game.
+4. Fix ship placement relative button (arrow button) and its function. [FIXED]
+5. Play button can't be clicked when three/four/five-square ship is currently selected.
+6. Graphics incompatibility with some versions of macOS Sierra (Worth noting, at least)
+7. Game ending cause game to lag(Game window becomes unresponsive)
 9. Win message doesn't show
 10. when typing name on leader board it only shows 2 characters
