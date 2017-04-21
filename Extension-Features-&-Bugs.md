@@ -6,6 +6,7 @@
 4. Add Placeholder for ship placement
 5. Name entry should be able to display up to 4 characters(High score prompt)
 6. A checklist of ships the player has destroyed
+7. online leader board
 
 # Bugs & Errors
 
